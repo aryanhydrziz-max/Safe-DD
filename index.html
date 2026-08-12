@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Office Campaign: Stop Workplace Bullying</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #3b82f6;
+            --accent: #ef4444;
+            --bg-light: #f8fafc;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Header & Navbar */
+        header {
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .logo span {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 8rem 2rem 5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+            opacity: 0.9;
+        }
+
+        .btn {
+            background: var(--accent);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #dc2626;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1200px;
+            margin: 4rem auto;
+            padding: 0 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-light);
+        }
+
+        /* Grid Cards */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            border-top: 4px solid var(--secondary);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+            font-size: 1.25rem;
+        }
+
+        .card ul {
+            list-style-type: none;
+        }
+
+        .card ul li {
+            margin-bottom: 0.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+            color: var(--text-light);
+        }
+
+        .card ul li::before {
+            content: "•";
+            color: var(--accent);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Report Banner */
+        .banner {
+            background: #e2e8f0;
+            border-radius: 8px;
+            padding: 3rem;
+            margin-top: 4rem;
+            text-align: center;
+        }
+
+        .banner h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="navbar">
+            <div class="logo">Office<span>Safety</span></div>
+            <button class="btn" onclick="alert('Silakan hubungi HRD atau Tim Compliance untuk pelaporan darurat.')">Lapor Insiden</button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Ciptakan Lingkungan Kerja yang Aman & Produktif</h1>
+        <p>Perundungan (Bullying) dalam bentuk apapun tidak memiliki tempat di kantor kita. Bersama kita bangun budaya kerja yang saling menghargai.</p>
+        <button class="btn" onclick="document.getElementById('info').scrollIntoView({behavior: 'smooth'})">Pelajari Lebih Lanjut</button>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container" id="info">
+        <div class="section-title">
+            <h2>Kenali & Cegah Workplace Bullying</h2>
+            <p>Pahami bentuk-bentuk perundungan agar kita bisa saling menjaga.</p>
+        </div>
+
+        <div class="grid">
+            <!-- Card 1 -->
+            <div class="card" style="border-top-color: var(--accent);">
+                <h3>Bentuk Verbal & Mental</h3>
+                <ul>
+                    <li>Memberikan julukan buruk atau menghina di depan umum.</li>
+                    <li>Memberikan kritik yang menjatuhkan secara personal, bukan profesional.</li>
+                    <li>Menyebarkan rumor atau gosip tidak benar di kantor.</li>
+                </ul>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card">
+                <h3>Bentuk Isolasi Sosial</h3>
+                <ul>
+                    <li>Sengaja mengucilkan rekan kerja dari diskusi atau proyek tim.</li>
+                    <li>Mengabaikan kehadiran seseorang saat berinteraksi kerja.</li>
+                    <li>Membuat rekan kerja merasa diasingkan secara sengaja.</li>
+                </ul>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card" style="border-top-color: #10b981;">
+                <h3>Tindakan Nyata Kita</h3>
+                <ul>
+                    <li>Berani bersuara (Speak Up) jika melihat tindakan bullying.</li>
+                    <li>Menjadi pendengar yang baik bagi korban yang membutuhkan dukungan.</li>
+                    <li>Melaporkan kejadian kepada pihak berwenang di perusahaan (HR).</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Banner Laporan -->
+        <div class="banner">
+            <h3>Mengalami atau Melihat Perundungan?</h3>
+            <p style="margin-bottom: 1.5rem; color: var(--text-light);">Perusahaan menjamin kerahasiaan identitas pelapor dan memberikan perlindungan penuh.</p>
+            <button class="btn" onclick="alert('Formulir pelaporan akan diarahkan ke sistem internal HR.')">Akses Saluran Pengaduan Rahasia</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Office Safety Campaign. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
